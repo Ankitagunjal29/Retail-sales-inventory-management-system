@@ -1,0 +1,26 @@
+product_id,product_name,category,selling_price,cost_price,stock_quantity
+1,Laptop,Electronics,55000,50000,25
+2,Mouse,Electronics,800,500,80
+3,Keyboard,Electronics,1500,1000,60
+4,Monitor,Electronics,12000,10000,20
+5,Office Chair,Furniture,7000,5000,15
+6,Desk,Furniture,10000,7500,12
+7,Webcam,Electronics,2500,1800,35
+8,USB Cable,Accessories,300,100,150
+9,Power Bank,Electronics,1800,1200,40
+10,Laptop Stand,Accessories,1200,700,50
+11,Printer,Electronics,9000,7000,10
+12,Tablet,Electronics,25000,22000,18
+13,SSD,Electronics,4500,3500,45
+14,Router,Electronics,2200,1600,30
+15,Headphones,Electronics,2000,1500,50
+16,Bookshelf,Furniture,8500,6500,10
+17,Speaker,Electronics,3500,2500,25
+18,Microphone,Electronics,4000,2800,20
+19,Pen Drive,Accessories,700,400,90
+20,Smartwatch,Electronics,8000,6500,22
+21,Projector,Electronics,30000,26000,8
+22,Extension Board,Accessories,500,250,70
+23,Phone Stand,Accessories,350,150,120
+24,Desk Lamp,Furniture,1800,1200,40
+25,Gaming Mouse,Electronics,2200,1700,28
